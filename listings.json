@@ -1,0 +1,23 @@
+[
+  {
+    "listing": "/References/index.html",
+    "items": [
+      "/References/Chemistry/Chemistry_Balancing.html",
+      "/References/General/Studying_AI_Age.html",
+      "/References/General/test_preparation.html"
+    ]
+  },
+  {
+    "listing": "/References/Chemistry_index.html",
+    "items": [
+      "/References/Chemistry/Chemistry_Balancing.html"
+    ]
+  },
+  {
+    "listing": "/References/General_index.html",
+    "items": [
+      "/References/General/Studying_AI_Age.html",
+      "/References/General/test_preparation.html"
+    ]
+  }
+]
