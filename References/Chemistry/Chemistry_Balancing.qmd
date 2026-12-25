@@ -1,0 +1,431 @@
+---
+title: "Balancing Chemical Equations"
+description: "Systematic balancing of chemical equations using fractional coefficients and linear algebra (row reduction)."
+categories: [Chemistry, Stoichiometry, Linear Algebra]
+
+format:
+    html:
+        include-in-header:
+            text: |
+                <script>
+                    window.MathJax = window.MathJax || {};
+                    window.MathJax.loader = window.MathJax.loader || {};
+                    window.MathJax.loader.load = (window.MathJax.loader.load || []).concat(['[tex]/mhchem']);
+                     window.MathJax.tex = window.MathJax.tex || {};
+                    window.MathJax.tex.packages = window.MathJax.tex.packages || {};
+                    window.MathJax.tex.packages['[+]'] = (window.MathJax.tex.packages['[+]'] || []).concat(['mhchem']);
+                </script>
+    pdf:
+        include-in-header:
+            text: |
+                \usepackage[version=4]{mhchem}
+
+---
+One of the most frustrating topics in beginning chemistry is the balancing of equations. Sometimes it's obvious but instructors love giving complicated chemical equations to balance that leave students constantly guessing and adjusting the coefficients of each chemical species. But, there is actually a way to do it systematically---all you have to do is be willing to put up with fractional coefficients, at least for a little bit. One of the first rules that you learn is that fractional coefficients are an improper way to balance an equation. This is technically true, but it's also true that you will see it done all the time in advanced chemistry courses. And if you don't mind fractions as coefficients, there is a relatively simple and systematic way to always get an answer (if there is one).
+
+**Using Fractions to Balance Chemical Equations:**
+
+The key to this method is that, if you work with fractional coefficients, you can always choose a specific compound to have the coefficient of 1. In general, you should choose the largest molecule/formula unit or the one with the highest number of different atoms. Let's look at the following reaction
+
+$${\mathrm{Fe}\mathrm{Cl}}_{3} + \mathrm{H}_{2}\mathrm{S} \rightarrow \mathrm{{Fe}}_{2}\mathrm{S}_{3} + \mathrm{H}\mathrm{Cl}$$
+
+For this one, all of the compounds are binary compounds (made up of two elements), but of these compounds, Fe~2~S~3~ is the largest, so we can set its coefficient to 1, and balance the rest of the compounds
+
+$$a\mathrm{Fe}\mathrm{Cl}_{3} + b\mathrm{H}_{2}\mathrm{S} \rightarrow \mathrm{Fe}_{2}\mathrm{S}_{3} + c\mathrm{H}\mathrm{Cl}$$
+
+If we use 1 as the coefficient of Fe~2~S~3~, then we know that we have 2 Fe atoms on the right. So, in order to have the same number of Fe atoms on the left, the coefficient of FeCl~3~ has to be 2.
+
+$$2\mathrm{{Fe}\mathrm{Cl}_{3}} + b\mathrm{H}_{2}\mathrm{S} \rightarrow \mathrm{Fe}_{2}\mathrm{S}_{3} + c\mathrm{H}\mathrm{Cl}$$
+
+Looking at Fe~2~S~3~ again, we know that we have 3 S atoms on the right, so we have to have 3 S atoms on the left and the coefficient of H~2~S has to be 3.
+
+$$2\mathrm{Fe}\mathrm{Cl}_{3} + 3\mathrm{H}_{2}\mathrm{S} \rightarrow \mathrm{Fe}_{2}\mathrm{S}_{3} + c\mathrm{H}\mathrm{Cl}$$
+
+Now we can balance H and Cl. Looking at the left side of the equation, we have 6 H and 6 Cl, so we have to have 6 H and 6 Cl on the right. This means the coefficient of HCl has to be 6.
+
+$$2\mathrm{Fe}\mathrm{Cl}_{3} + 3\mathrm{H}_{2}\mathrm{S} \rightarrow \mathrm{Fe}_{2}\mathrm{S}_{3} + 6\mathrm{H}\mathrm{Cl}$$
+
+There are two things I wanted to note here, the first is that in this case we didn't even need to have fractions, but setting the coefficient of Fe~2~S~3~ to be one was what let us solve the equation more systematically. The second is that if we didn't have an equal number of H and Cl on the left, we would not be able to balance this equation, since changing the coefficient of either FeCl~3~ or H~2~S would disrupt the 2:3 ratio of Fe atoms to S atoms needed to create Fe~2~S~3~.
+
+We can count the total number of atoms of each element on each side to make sure we have balanced correctly.
+
+For Fe:
+
+$$2 \cdot 1 = 1 \cdot 2$$
+
+$$2 = 2$$
+
+For S:
+
+$$3 \cdot 1 = 1\  \cdot 3$$
+
+$$3 = 3$$
+
+For Cl:
+
+$$2 \cdot 3 = 6 \cdot 1$$
+
+$$6 = 6$$
+
+For H:
+
+$$3 \cdot 2 = 6 \cdot 1$$
+
+$$6 = 6$$
+
+Let's look at an example that will require fractions now.
+
+$$\mathrm{P}_{2}\mathrm{H}_{4} \rightarrow \mathrm{P}\mathrm{H}_{3} + \mathrm{P}_{4}$$
+
+In this example, we have two binary compounds and one homonuclear (only one element) molecule. Of the two binary compounds, P~2~H~4~ is the larger, so we can set its coefficient to be one.
+
+$$\mathrm{P}_{2}\mathrm{H}_{4} \rightarrow a\mathrm{P}\mathrm{H}_{3} + b\mathrm{P}_{4}$$
+
+Since hydrogen only appears once on each side, we should balance it first. Since we have 4 H atoms on the left and 3 H atoms on the right, we can find the coefficient that balances the hydrogens by setting:
+
+$$4 = 3 \cdot a$$
+
+$$a = \frac{4}{3}$$
+
+Then the equation becomes:
+
+$$\mathrm{P}_{2}\mathrm{H}_{4} \rightarrow \frac{4}{3}\mathrm{P}\mathrm{H}_{3} + b\mathrm{P}_{4}$$
+
+We then have to balance the phosphorus atoms. On the left we have 2 P atoms and on the right we have 4 and $\tfrac{4}{3}$ P atoms, where the coefficient *b* can be used to scale the 4 to give us a total of two.
+
+$$2 = \frac{4}{3} + 4 \cdot b$$
+
+$$\frac{2}{3} = 4\  \cdot b$$
+
+$$b = \frac{1}{6}$$
+
+So then the final equation is
+
+$$\mathrm{P}_{2}\mathrm{H}_{4} \rightarrow \frac{4}{3}\mathrm{P}\mathrm{H}_{3} + \frac{1}{6}\mathrm{P}_{4}$$
+
+To get rid of the fractions, we multiply both sides by 6 to get:
+
+$$6\mathrm{P}_{2}\mathrm{H}_{4} \rightarrow 8\mathrm{P}\mathrm{H}_{3} + \mathrm{P}_{4}$$
+
+We can check that the total atoms of each element add up.
+
+For P:
+
+$$6 \cdot 2 = 8 + 4$$
+
+$$12 = 12$$
+
+For H:
+
+$$6 \cdot 4 = 8 \cdot 3$$
+
+$$24 = 24$$
+
+Note that, even though P~4~ ended up having the coefficient of 1, if we had started with that, it would have been difficult to balance the other two species since P atoms appear more than once on each side. One last thing to note is that if *a* had ended up being greater than 2, then *b* would have to be negative. Since having a negative coefficient doesn't make sense, that would mean that the equation would have been unable to be balanced as is.
+
+$$\mathrm{Al}_\mathrm{(s)} + \mathrm{N}\mathrm{H}_{4}\mathrm{Cl}\mathrm{O}_{4\mathrm{(s)}} \rightarrow \mathrm{Al}_{2}\mathrm{O}_{3\mathrm{(s)}} + \mathrm{Al}\mathrm{Cl}_{3\mathrm{(s)}} + \mathrm{H}_{2}\mathrm{O}_\mathrm{(l)} + \mathrm{N}_{2\mathrm{(g)}}$$
+
+A lot of time you want to start with balancing the metal atoms, but in this case, there are a few reasons to not start with aluminum. First, it appears twice on the right, so you have more degrees of freedom to balance around. Second, the compound with the most atoms and the most different kinds of atoms is NH~4~ClO~4~, so let's set that compound's coefficient to 1 instead.
+
+$${a\mathrm{Al}_\mathrm{(s)} + \mathrm{N}\mathrm{H}_{4}\mathrm{Cl}\mathrm{O}_{4\mathrm{(s)}}} \rightarrow b\mathrm{Al}_{2}\mathrm{O}_{3\mathrm{(s)}} + c\mathrm{Al}\mathrm{Cl}_{3\mathrm{(s)}} + d\mathrm{H}_{2}\mathrm{O}_{\mathrm{(l)}} + e\mathrm{N}_{2\mathrm{(g)}}$$
+
+We can start by balancing all the elements in NH~4~ClO~4~ (ammonium perchlorate). Nitrogen is a good starting point since it only appears once on each side. Since there is one nitrogen atom on the left and two on the right, the only way to balance this is to set the coefficient of N~2~ to be $\tfrac{1}{2}$.
+
+$${a\mathrm{Al}}_{\mathrm{(s)}} + \mathrm{N}\mathrm{H}_{4}\mathrm{Cl}\mathrm{O}_{4\mathrm{(s)}} \rightarrow b\mathrm{Al}_{2}\mathrm{O}_{3\mathrm{(s)}} + c\mathrm{Al}\mathrm{Cl}_{3\mathrm{(s)}} + d\mathrm{H}_{2}\mathrm{O}_{\mathrm{(l)}} + \frac{1}{2}\mathrm{N}_{2\mathrm{(g)}}$$
+
+The next element, hydrogen, also only appears once on each side, so we can go ahead and balance it next. Since there are 4 H atoms on the left and 2 on the right, we can balance this by setting the coefficient of H~2~O to be 2.
+
+$${a\mathrm{Al}}_\mathrm{(s)} + \mathrm{N}\mathrm{H}_{4}\mathrm{Cl}\mathrm{O}_{4\mathrm{(s)}} \rightarrow b\mathrm{Al}_{2}\mathrm{O}_{3\mathrm{(s)}} + c\mathrm{Al}\mathrm{Cl}_{3\mathrm{(s)}} + 2\mathrm{H}_{2}\mathrm{O}_\mathrm{(l)} + \frac{1}{2}\mathrm{N}_{2\mathrm{(g)}}$$
+
+Next up, chlorine also only appears once on each side, so we can balance that next. On the left we have one Cl atom and on the right we have 3 Cl atoms. So we can solve this by setting the coefficient of AlCl~3~ to be $\tfrac{1}{3}$.
+
+$${a\mathrm{Al}}_{\mathrm{(s)}} + \mathrm{N}\mathrm{H}_{4}\mathrm{Cl}\mathrm{O}_{4\mathrm{(s)}} \rightarrow b\mathrm{Al}_{2}\mathrm{O}_{3\mathrm{(s)}} + \frac{1}{3}\mathrm{AlCl}_{3\mathrm{(s)}} + 2\mathrm{H_{2}O}_\mathrm{(l)} + \frac{1}{2}\mathrm{N}_{2\mathrm{(g)}}$$
+
+We then have the last element in ammonium perchlorate, oxygen. This one appears twice on the right, so it's good that we did it last, because now we only have to tweak the coefficient of Al~2~O~3~ to balance it. On the left we have 4 O atoms, and on the right we have 5, but two come from H~2~O, which we have already set, and cannot change without messing up the hydrogen balance. That means we want the 2 O atoms from H~2~O and the number of O atoms from Al~2~O~3~ to equal 4. So, that means we want Al~2~O~3~ to give 2 O atoms. Since there are 3 O atoms in Al~2~O~3~, we can say that:
+
+$$4 = 3 \cdot b + 2$$
+
+$$3 \cdot b = 2$$
+
+Or,
+
+$$b = \frac{2}{3}$$
+
+So, the equation then becomes:
+
+$${a\mathrm{Al}_\mathrm{(s)}} + \mathrm{NH}_{4}\mathrm{ClO}_{\mathrm{4(s)}} \rightarrow \frac{2}{3}\mathrm{Al}_{2}\mathrm{O}_{3\mathrm{(s)}} + \frac{1}{3}\mathrm{AlCl}_{3\mathrm{(s)}} + 2\mathrm{H_{2}O}_\mathrm{(l)} + \frac{1}{2}\mathrm{N}_{2\mathrm{(g)}}$$
+
+Now we finally have to balance the aluminums. On the left we have only 1 aluminum atom, while on the right we have $\tfrac{5}{3}$ aluminum atoms, since:
+
+$$2 \cdot \frac{2}{3} + \frac{1}{3} = \frac{5}{3}$$
+
+So, we know that the coefficient of Al is $\tfrac{5}{3}$. So the equation can be written as:
+
+$$\frac{5}{3}\mathrm{Al}_\mathrm{(s)} + \mathrm{NH}_{4}\mathrm{ClO}_\mathrm{4(s)} \rightarrow \frac{2}{3}\mathrm{Al}_{2}\mathrm{O}_\mathrm{3(s)} + \frac{1}{3}\mathrm{AlCl}_\mathrm{3(s)} + 2\mathrm{H_{2}O}_\mathrm{(l)} + \frac{1}{2}\mathrm{N}_\mathrm{2(g)}$$
+
+So, in order to get rid of all the fractions, we can multiply by the least common multiple of all the denominators, which, for 2 and 3, is 6. If we multiply the entire equation by 6, we get:
+
+$$\mathrm{10Al}_\mathrm{(s)} + \mathrm{6NH}_{4}\mathrm{ClO}_\mathrm{4(s)} \rightarrow 4\mathrm{{Al}_{2}O}_\mathrm{3(s)} + 2\mathrm{AlCl}_\mathrm{3(s)} + 12\mathrm{H_{2}O}_\mathrm{(l)} + \mathrm{3N}_\mathrm{2(g)}$$
+
+We can verify that this is correct by making sure we have the same number of each atom on both sides.
+
+For Al:
+
+$$10 = 4 \cdot 2 + 2$$
+
+$$10 = 10$$
+
+For N:
+
+$$6 = 3 \cdot 2$$
+
+$$6 = 6$$
+
+For H:
+
+$$6 \cdot 4 = 12 \cdot 2$$
+
+$$24 = 24$$
+
+For Cl:
+
+$$6 = 2 \cdot 3$$
+
+$$6 = 6$$
+
+For O:
+
+$$6 \cdot 4 = 4 \cdot 3 + 12$$
+
+$$24 = 24$$
+
+**Advanced Balancing with Linear Algebra:**
+
+The above steps all require making a choice for which chemical species' coefficient becomes 1. As we've seen, it's generally the largest compound or the one composed of the largest number of different elements. However, for students who have a bit more of an advanced mathematics background and know linear algebra, there is a fully systematic method for balancing any chemical equation. In general, the above method is more than sufficient for any undergraduate chemistry class, but for students interested in the most mathematically rigorous way to balance chemical equations, matrices are the way to go. Let's look at the last chemical equation again:
+
+$$\mathrm{Al}_\mathrm{(s)} + \mathrm{{NH}_{4}{ClO}}_\mathrm{4(s)} \rightarrow \mathrm{{Al}_{2}O}_\mathrm{3(s)} + \mathrm{AlCl}_\mathrm{3(s)} + \mathrm{H_{2}O}_\mathrm{(l)} + \mathrm{N}_\mathrm{2(g)}$$
+
+We can write each coefficient as a variable:
+
+$${a\mathrm{Al}}_\mathrm{(s)} + {b\mathrm{{NH}_{4}{ClO}}}_\mathrm{4(s)} \rightarrow {c\mathrm{{Al}_{2}O}}_\mathrm{3(s)} + {d\mathrm{AlCl}}_\mathrm{3(s)} + {e\mathrm{{H}_{2}O}}_\mathrm{(l)} + {f\mathrm{N}}_\mathrm{2(g)}$$
+
+What this expression is really saying is that on the left we have 1 Al atom in each unit/atom of Al~(s)~ and 0 Al atoms in each formula unit of NH~4~ClO~4(s)~. Meanwhile on the right we have 2 atoms of Al for each formula unit of Al~2~O~3(s)~, 1 atom of Al for each formula unit of AlCl~3(s)~, and 0 atoms of Al for each molecule of both H~2~O~(l)~ and N~2(g)~. When the equation is balanced, we need to have the same amount of Al atoms on the left and the right. We can write this as an equation:
+
+$$1 \cdot a + 0 \cdot b = 2 \cdot c + 1 \cdot d + 0 \cdot e + 0\  \cdot f$$
+
+When working with matrices in linear algebra, as we'll soon see, we usually want all the variables on the same side and any constants on the other side. In a chemical equation, the variables are the coefficients of each chemical species and there is no constant. So that means we rewrite the above equation as:
+
+$$1a + 0b - 2c - 1d - 0e - 0f = 0$$
+
+We can do this for each element. For N we have:
+
+$$0a + 1b - 0c - 0d - 0e - 2f = 0$$
+
+For H we have:
+
+$$0a + 4b - 0c - 0d - 2e - 0f = 0$$
+
+For Cl we have:
+
+$$0a + 1b - 0c - 3d - 0e - 0f = 0$$
+
+And finally for O we have:
+
+$$0a + 4b - 3c - 0d - 1e - 0f = 0$$
+
+The reason I kept all the 1 and 0 coefficients is that we have a system of linear equations, whose coefficients and constants can be written as a matrix, in this case a 5×7 matrix:
+
+$$\begin{pmatrix}
+1 & 0 & - 2 & - 1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 & 0 & - 2 & 0 \\
+0 & 4 & 0 & 0 & - 2 & 0 & 0 \\
+0 & 1 & 0 & - 3 & 0 & 0 & 0 \\
+0 & 4 & - 3 & 0 & - 1 & 0 & 0
+\end{pmatrix}$$
+
+So, now that we have this matrix we can solve it by a process known as row reduction. To be completely honest, this method is most useful when you have a graphing calculator or a computer program that can do the row reduction for you, it's fast and solves the problem almost instantly. But let's do the row reduction by hand here. To reduce the rows we can do one of three different operations:
+
+i.  Interchange any two rows
+
+ii. Multiply any row by a nonzero constant
+
+iii. Add or subtract a row multiplied by any nonzero constant to another row
+
+The goal is to get it into a form where the 5×5 square submatrix to the left is a diagonal matrix with 1s along the diagonal and all other elements as zeros. This is a form known as reduced row echelon form. An intermediary form is called row echelon form where there are 1s running down the diagonal, but only the elements to the left of the 1s are required to be zero.
+
+To start the row reduction, the first (leftmost) column is already in a good position as there is a 1 at the top and all the other elements are zero. For the second column, we want the element in the second row to be a 1 and all elements below it to be zero. To do this we start by subtracting 4 times the second row from the third row.
+
+$R_{3} - 4R_{2}:$
+
+$$\begin{pmatrix}
+1 & 0 & - 2 & - 1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 & 0 & - 2 & 0 \\
+0 - 4 \cdot 0\  & 4 - 4 \cdot 1 & 0 - 4 \cdot 0 & 0 - 4 \cdot 0 & - 2 - 4 \cdot 0 & 0 - 4 \cdot - 2 & 0 - 4 \cdot 0 \\
+0 & 1 & 0 & - 3 & 0 & 0 & 0 \\
+0 & 4 & - 3 & 0 & - 1 & 0 & 0
+\end{pmatrix} =$$
+
+$$\begin{pmatrix}
+1 & 0 & - 2 & - 1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 & 0 & - 2 & 0 \\
+0 & 0 & 0 & 0 & - 2 & 8 & 0 \\
+0 & 1 & 0 & - 3 & 0 & 0 & 0 \\
+0 & 4 & - 3 & 0 & - 1 & 0 & 0
+\end{pmatrix}$$
+
+We then do something similar for each of the rows after the second row. We then subtract the second row from the fourth row.
+
+$R_{4} - R_{2}:$
+
+$$\begin{pmatrix}
+1 & 0 & - 2 & - 1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 & 0 & - 2 & 0 \\
+0 & 0 & 0 & 0 & - 2 & 8 & 0 \\
+0 & 0 & 0 & - 3 & 0 & 2 & 0 \\
+0 & 4 & - 3 & 0 & - 1 & 0 & 0
+\end{pmatrix}$$
+
+And finally, we subtract four times the second row from the fifth row.
+
+$R_{5} - 4R_{2}:$
+
+$$\begin{pmatrix}
+1 & 0 & - 2 & - 1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 & 0 & - 2 & 0 \\
+0 & 0 & 0 & 0 & - 2 & 8 & 0 \\
+0 & 0 & 0 & - 3 & 0 & 2 & 0 \\
+0 & 0 & - 3 & 0 & - 1 & 8 & 0
+\end{pmatrix}$$
+
+In order to get non-zero diagonal elements, we then interchange the third and fifth rows.
+
+$R_{3} \leftrightarrow R_{5}:$
+
+$$\begin{pmatrix}
+1 & 0 & - 2 & - 1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 & 0 & - 2 & 0 \\
+0 & 0 & - 3 & 0 & - 1 & 8 & 0 \\
+0 & 0 & 0 & - 3 & 0 & 2 & 0 \\
+0 & 0 & 0 & 0 & - 2 & 8 & 0
+\end{pmatrix}$$
+
+The next step is to multiply the third row by $-\tfrac{1}{3}$.
+
+$R_{3} \times - \frac{1}{3}\ :$
+
+$$\begin{pmatrix}
+1 & 0 & - 2 & - 1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 & 0 & - 2 & 0 \\
+0 & 0 & 1 & 0 & \frac{1}{3} & - \frac{8}{3} & 0 \\
+0 & 0 & 0 & - 3 & 0 & 2 & 0 \\
+0 & 0 & 0 & 0 & - 2 & 8 & 0
+\end{pmatrix}$$
+
+We then multiply the fourth row by $-\tfrac{1}{3}$:
+
+$R_{4} \times - \frac{1}{3}\ :$
+
+$$\begin{pmatrix}
+1 & 0 & - 2 & - 1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 & 0 & - 2 & 0 \\
+0 & 0 & 1 & 0 & \frac{1}{3} & - \frac{8}{3} & 0 \\
+0 & 0 & 0 & 1 & 0 & - \frac{2}{3} & 0 \\
+0 & 0 & 0 & 0 & - 2 & 8 & 0
+\end{pmatrix}$$
+
+And finally we multiply the fifth row by $-\tfrac{1}{2}$:
+
+$R_{5} \times - \frac{1}{2}\ :$
+
+$$\begin{pmatrix}
+1 & 0 & - 2 & - 1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 & 0 & - 2 & 0 \\
+0 & 0 & 1 & 0 & \frac{1}{3} & - \frac{8}{3} & 0 \\
+0 & 0 & 0 & 1 & 0 & - \frac{2}{3} & 0 \\
+0 & 0 & 0 & 0 & 1 & - 4 & 0
+\end{pmatrix}$$
+
+We now have the matrix in row echelon form. From here, we can get the matrix in reduced row echelon form by subtracting from each row each of its non-zero elements multiplied by the row underneath it that contains a leading 1 in the same column. For the first row, we subtract −2 times the third row and −1 times the fourth row. Or, more simply, we add 2 times the third row and the fourth row.
+
+$R_{1} + {2R}_{3} + R_{4}:$
+
+$$\begin{pmatrix}
+1 + 2 \cdot 0 + 0 & 0 + 2 \cdot 0 + 0 & - 2 + 2 \cdot 1 + 0 & - 1 + 2 \cdot 0 + 1 & 0 + 2 \cdot \frac{1}{3} + 0 & 0 - 2 \cdot \frac{8}{3} - \frac{2}{3} & 0 + 2 \cdot 0+0\  \\
+0 & 1 & 0 & 0 & 0 & - 2 & 0 \\
+0 & 0 & 1 & 0 & \frac{1}{3} & - \frac{8}{3} & 0 \\
+0 & 0 & 0 & 1 & 0 & - \frac{2}{3} & 0 \\
+0 & 0 & 0 & 0 & 1 & - 4 & 0
+\end{pmatrix}$$
+
+$$= \begin{pmatrix}
+1 & 0 & 0 & 0 & \frac{2}{3} & - 6 & 0 \\
+0 & 1 & 0 & 0 & 0 & - 2 & 0 \\
+0 & 0 & 1 & 0 & \frac{1}{3} & - \frac{8}{3} & 0 \\
+0 & 0 & 0 & 1 & 0 & - \frac{2}{3} & 0 \\
+0 & 0 & 0 & 0 & 1 & - 4 & 0
+\end{pmatrix}$$
+
+We then have to get rid of the $\tfrac{2}{3}$ in the fifth column of the first row. We do this by subtracting $\tfrac{2}{3}$ times the fifth row from the first row.
+
+$R_{1} - \frac{2}{3}R_{5}:$
+
+$$\begin{pmatrix}
+1 & 0 & 0 & 0 & 0 & - \frac{10}{3} & 0 \\
+0 & 1 & 0 & 0 & 0 & - 2 & 0 \\
+0 & 0 & 1 & 0 & \frac{1}{3} & - \frac{8}{3} & 0 \\
+0 & 0 & 0 & 1 & 0 & - \frac{2}{3} & 0 \\
+0 & 0 & 0 & 0 & 1 & - 4 & 0
+\end{pmatrix}$$
+
+And finally, the last thing we need to do to get the matrix into reduced row echelon form is to subtract $\tfrac{1}{3}$ times the fifth row from the third row.
+
+$R_{3} - \frac{1}{3}R_{5}:$
+
+$$\begin{pmatrix}
+1 & 0 & 0 & 0 & 0 & - \frac{10}{3} & 0 \\
+0 & 1 & 0 & 0 & 0 & - 2 & 0 \\
+0 & 0 & 1 & 0 & 0 & - \frac{4}{3} & 0 \\
+0 & 0 & 0 & 1 & 0 & - \frac{2}{3} & 0 \\
+0 & 0 & 0 & 0 & 1 & - 4 & 0
+\end{pmatrix}$$
+
+This matrix in reduced row echelon form is equivalent to five different equations
+
+$$a - \frac{10}{3}f = 0 \rightarrow a = \frac{10}{3}f$$
+
+$$b - 2f = 0 \rightarrow b = 2f$$
+
+$$c - \frac{4}{3}f = 0 \rightarrow c = \frac{4}{3}f$$
+
+$$d - \frac{2}{3}f = 0 \rightarrow d = \frac{2}{3}f$$
+
+$$e - 4f = 0 \rightarrow e = 4f$$
+
+From inspection, we can see that if we set *f*=3, all of the fractions will become whole numbers and we get: *a*=10, *b*=6, *c*=4, *d*=2, and *e*=12. This makes the equation the exact same as we found in the previous section:
+
+$$\mathrm{10Al}_\mathrm{(s)} + \mathrm{{6NH}_{4}{ClO}}_\mathrm{4(s)} \rightarrow \mathrm{{4Al}_{2}O}_\mathrm{3(s)} + \mathrm{2AlCl}_\mathrm{3(s)} + \mathrm{12{H}_{2}O}_\mathrm{(l)} + \mathrm{3N}_\mathrm{2(g)}$$
+
+Now, obviously, this was a lot of writing and doing row reduction of a 5×7 matrix by hand is considerably more work than the previous method. However, there are two big benefits. The first is, as I mentioned earlier, that if you have a graphing calculator or a computer program, there is usually a command to reduce a matrix to reduced row echelon form (something like rref()), and the program will generally do this instantaneously. In fact, pretty much no one does row reduction by hand outside of a linear algebra class. I should also mention that with a computer you can easily solve systems of linear equations in many ways using matrices, not just through row reduction.
+
+The other benefit is that row reduction can tell you if the equation can't be balanced. For example, if you do a row reduction and get a result that looks like the following:
+
+$$\begin{pmatrix}
+1 & 0 & 0 & 0 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 & 0 & 0 & 0 \\
+0 & 0 & 1 & 0 & 0 & 0 & 0 \\
+0 & 0 & 0 & 1 & 0 & 0 & 0 \\
+0 & 0 & 0 & 0 & 1 & 0 & 0 \\
+0 & 0 & 0 & 0 & 0 & 1 & 0
+\end{pmatrix}$$
+
+Note the change in size from 5×7 to 6×7, just to avoid the complication that the similar 5×7 matrix would mean that the value of f is unconstrained (see below). The above matrix tells you that the only possible solution is one where *a*=*b*=*c*=*d*=*e*=*f*=0, the trivial null solution. This basically tells you that the reaction can't be balanced as is. You could also get a result that looks something like
+
+$$\begin{pmatrix}
+1 & 0 & 0 & 0 & 0 & - 3 & 0 \\
+0 & 1 & 0 & 0 & 0 & - \frac{3}{2} & 0 \\
+0 & 0 & 1 & 0 & 0 & - 2 & 0 \\
+0 & 0 & 0 & 0 & 1 & - 1 & 0 \\
+0 & 0 & 0 & 0 & 0 & 0 & 0
+\end{pmatrix}$$
+
+This matrix, with one row of all zeros, would tell you that one of the equations is redundant, that is it's just a combination of any of the other four equations multiplied by a constant (properly referred to as a linear combination) and functionally the same equation. This means that there is no unique solution and that any set of variables with the constraints *a*=3*f*, *b*=3/2*f*, *c*=2*f*, and *e*=*f* with *d* completely unconstrained will solve the chemical equation.

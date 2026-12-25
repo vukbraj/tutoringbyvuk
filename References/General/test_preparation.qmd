@@ -1,0 +1,53 @@
+---
+title: "Tips for Preparing for Exams"
+description: "My tips for effective and sustainable routines for studying for exams."
+categories: [Study Habits, Taking Exams]
+---
+
+Unfortunately, no matter what we do, exams are stressful, and they are a lot of work. But hopefully, with some of these tips the studying process can become at least a little less painful. To be clear, my credentials and work experience are in physical science, not education, but these were some habits that I found helpful in my time as a student that I hope can help you. 
+
+<b>Tip #1: Study by Doing Practice Problems</b>
+
+Of all the tips here, this is the most important one. A lot of students will reread notes or even textbook chapters over and over in an attempt to absorb the material. But this is probably one of the most inefficient ways to learn material. Ideally, textbook reading should only happen once over the course of the term. Textbooks are dense, and slow to get through, and they are meant either as a reference or as your first build-up for the material. 
+
+Similarly, going through class notes once is helpful, but rereading course notes again and again tends to do a poor job of committing the information to memory. Slightly better is making your own study sheets, as the act of writing down equations and concepts does commit things to memory, but I still think it’s lacking because in the end you are putting the information down in the abstract instead of applying it to actual problems. 
+
+So, in my view, the very best way to prepare for a final exam, or any exam, is to do a bunch of practice problems. I think of it this way, when a musician wants to prepare for an audition, they practice the selection of music assigned to them. The true way to build competence in any skill is repetition and correction, and this is just as true in math and physical science as it is in any other field!
+
+The practice problems can come from anywhere, the textbook, instructor-provided practice problems, old exams, or whatever, just make sure that they are testing the relevant concepts. I do think that this is where textbooks really shine, though. Most of them will have a wide array of problems that weren’t assigned for homework—those are a gold mine for exam prep. 
+
+<b>Tip #2: Do Not Be Ashamed of Answer Keys, Cherish Them, Actually!</b>
+
+This is probably one of my biggest educational soap-box moments. I absolutely hate it when people present answer keys as cheating. Used properly, they are probably the best resource that a student can have in learning. As I mentioned in the previous tip, building competence in any skill requires repetition and correction. That correction cannot happen if you don’t have any way of knowing if what you have been doing is right or not. 
+
+Yes, you should always attempt to do practice problems without guidance, because you won’t have an answer key with you on the exam and you need to train your brain to move through the problem without the comfort that having a source of certainty provides. But spending 30 minutes stuck on a problem just wastes time, increases frustration and anxiety, and doesn’t teach you anything.   
+
+So, what I suggest is, give yourself 10 minutes to do the problem on your own. If you haven’t been able to make any progress on the problem after that, go and look for a solution. Even if you don’t get stuck, you should always compare your answer to a solution after you are done. The main downside of solutions is that they’re not always easy to find (in my professional opinion, solutions manuals should be a standard part of every textbook, or at least a standard companion volume).
+
+Fortunately for the students of the modern era, LLMs like ChatGPT, Google Gemini, or whatever your favorite one is, are an amazing substitute. In fact, they can often be even better because you can interact with them and the ability to interact and ask questions is amazing for learning! Just remember, LLMs can make mistakes, so it’s important to not take them entirely at their word and to make sure that you follow along and keep an eye out for mistakes as you read their output.
+
+<b>Tip #3: Avoid Cramming and Endless Studying!</b>
+
+The first part of this tip is probably familiar. Don’t cram if you can avoid it! I am a firm believer that it’s never too late and that you can always take steps to improve future outcomes. But exam preparation is always done best over time. Spending 2-3 hours a day over 3 days is always going to yield better results than a 6-hour session on one day. 
+
+While rest is always great, I realize it’s a luxury that most students don’t really have given the number of classes they have to prepare for. Instead, consider changing up subjects every few hours, and remember that we are not robots and will eventually reach our limit for the day. Similarly, one of the best things you can do is to create a finite plan for how much you will study. Tell yourself that you will do a certain amount of practice problems from each chapter and then, when you’re done, you’re done.
+
+Going back and studying more just in case is one of the biggest traps students face. It’s so tempting to say, “I should go back and look at this just in case,” but really, you’re just feeding an anxiety loop and creating a never-ending task, not actually tightening up your skills. Creating a closed-ended workload helps immensely with motivation and drive, and rest is invaluable. 
+
+<b>Tip #4: Location, Location, Location!</b>
+
+One of the worst parts about finals week is how the exams start to seep into every aspect of your life. That lack of separation can cause a lot of anxiety, which leads to procrastination and inefficient studying. Finding a separate space to study is a great way to not only stay focused, but to maintain a sense of separation between your personal and academic life when exams feel so overwhelming. Ideally those spaces should be convenient to access because otherwise it’ll just be a drain to go between and it’ll encourage either procrastination or monastic reclusion. 
+
+When I was in college, I would study in the Law Library which was just a 5-minute walk from the dorm where I lived. It was a quiet space away from distractions that I could easily remove myself from if needed. And while libraries are great if they’re not too far away, any place with a little bit of separation works just fine. 
+
+<b>Tip #5: Take Care of Yourself!</b>
+
+One of my professional goals is to treat students as capable adults and not fuss over their personal decisions like an overbearing parent. But, that said, I’d also be lying to all of you if I didn’t emphasize that if you are well-rested, eating well, exercising, and socializing, you will be sharper and more focused on your exams than if you come out of a study hole on two hours of sleep, an empty stomach, and fueled solely by the coffee in your veins. Realistically, exams will disrupt your daily routines and make self-care harder no matter what you do.
+
+But it’s not all or nothing, taking some amount of time to have a nice dinner, take a warm shower, and get some good sleep is important, and will do you more good than an extra hour of studying. It’s absolutely ok to get less sleep than you were expecting, have a low-quality meal, and miss a workout or two. None of us are time management gods. Just remember that the more that you let basic self-care lack, the worse you will do overall.
+
+<b>Tip #6: Exams Are Really Important, but They’re Also Just Exams</b>
+
+I would be lying to you if I said your grades are not important. They are. They will matter for professional schools, especially medical schools, if those are your goals. They will matter for graduate programs, though not as much. And they will be a way to distinguish yourself on job applications out of college. But the thing is, as much as they matter, they also won’t define your life. You will be able to, and you will have to, build the life that you want for yourself regardless of your test scores. All that is to say that you should take your exams seriously, but remember, they are just one data point, and they will not on their own determine the path of your life.
+
+When I work with someone, the goal is to improve test scores, yes. But, as with any other skill, there will be variance for each test, and the overall trend is much more important.  One of the best ways to improve performance is to reduce the stakes, because high stakes lead to anxiety and dread which impair performance. So, just remember, do your best and try hard, but these are still only exams, and they will be over and life will move on afterwards. You’ve earned a break after them. 

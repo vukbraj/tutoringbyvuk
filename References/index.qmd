@@ -1,0 +1,22 @@
+---
+title: "Study Guides & References"
+listing:
+    contents:
+        - "General/*.qmd"
+        - "Chemistry/*.qmd"
+        - "Physics/*.qmd"
+        - "Math/*.qmd"
+    type: grid # or "table" for a compact, sortable list
+    categories: true
+    sort: "title asc" 
+    fields: [title, description, categories, reading-time]
+---
+
+Here you'll find a list of all of my articles. If you're interested in a specific subject, use the links below.
+
+::: {.button-grid}
+[General References](General_index.qmd){.btn-tutorsite}
+
+[Chemistry References](Chemistry_index.qmd){.btn-tutorsite}
+
+:::

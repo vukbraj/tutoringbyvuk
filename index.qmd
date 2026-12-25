@@ -1,0 +1,24 @@
+---
+title: "Welcome!"
+---
+
+Are your science and math classes the bane of your existence? It’s a common feeling, sadly. Fortunately, I’m here to help. Hi! I’m Vuk—and I am a tutor who specializes in helping college and high-school students with physics, chemistry, and applied math courses. I work with students from a range of backgrounds and with varied goals, and I strive to always treat each student with respect and as a capable decision-maker regardless of age.
+
+
+I’d love to work with you whether you are interested in improving test scores, increasing your GPA for professional and graduate programs, getting a deeper understanding of a subject you are passionate about, or just trying to keep your head afloat for the next semester! Please feel free to check out my list of taught subjects, pricing and policies, and contact info if you’d like to set up lessons!
+
+::: {.button-grid}
+[See Pricing and Policies](policies.qmd){.btn-tutorsite}
+
+[Contact Me!](contact.qmd){.btn-tutorsite}
+
+[Course Offerings](offerings.qmd){.btn-tutorsite}
+
+[About Me](about.qmd){.btn-tutorsite}
+:::
+
+I have an ever-growing list of articles and study aides to help students develop good study habits and to explain topics that I find frequently cause learning blocks.
+
+:::{style="margin-top: 1.5rem; text-align: center;"}
+[Check them out here!](References/index.qmd){.btn-tutorsite}
+:::

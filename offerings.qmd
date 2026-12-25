@@ -1,0 +1,40 @@
+---
+title: "Course Offerings" 
+---
+<style>
+    .spaced-bullets ul > li {
+        margin-bottom: 0.5rem;
+    }
+    .spaced-bullets ul > li > p {
+        margin-bottom: 0;
+    }
+    .spaced-bullets ul > li:last-child {
+        margin-bottom: 0;
+    }
+</style>
+
+I have direct experience with the following courses and would be happy to help you in your studies with them. Even though I specialize in physics, chemistry, materials science, and applied math courses, many fundamental engineering courses contain much of the same content, so please don’t hesitate to reach out if you are looking for help in a course in a different department that is closely related to one of the offerings below. 
+
+
+Furthermore, I love learning about new topics, so if you are interested in a course that isn’t listed but is related to physical sciences and engineering, feel free to send me an email about it. If you give me a short description of the course and what it entails, I will look to see if I can prepare the material to a level where I can provide you with high-quality instruction. For any course inquiry, I always appreciate being sent a copy of the class syllabus along with any required or recommended textbooks so that I can better assess if I can be helpful to you. 
+
+<b>High School:</b>
+
+:::{.spaced-bullets}
+*	<u>Physics:</u> General Physics, Honors Physics, AP Physics 1, AP Physics 2, AP Physics C: Mechanics, AP Physics C: Electricity and Magnetism, IB Physics (SL and HL)
+*	<u>Chemistry:</u> General Chemistry, Honors Chemistry, AP Chemistry, IB Chemistry (SL and HL)
+*	<u>Math:</u> Algebra, Geometry, Algebra II, Trigonometry, Pre-Calculus, AP Calculus AB, AP Calculus BC, IB Mathematics: Analysis and Approaches (SL and HL)
+:::
+
+<b>College:</b>
+
+:::{.spaced-bullets}
+*	<u>Physics:</u> General Physics (Non-Calculus and Calculus-Based), Classical Mechanics, Modern Physics, Electricity and Magnetism, Quantum Mechanics, Thermal and Statistical Physics, Solid-State Physics
+*	<u>Chemistry:</u> General Chemistry, Organic Chemistry, Inorganic Chemistry, Physical Chemistry
+*	<u>Materials Science:</u> Thermodynamics, Phase Transformations, Mechanical Properties, Dislocations, Electron Microscopy 
+*	<u>Applied Math:</u> Calculus I–III, Linear Algebra, Differential Equations
+:::
+
+:::{style="margin-top: 1.5rem; text-align: center;"}
+[Contact Me!](contact.qmd){.btn-tutorsite}
+:::

@@ -1,0 +1,63 @@
+project:
+  type: website
+  resources:
+    - Assets/
+    
+
+website:
+  title: "Tutoring by Vuk"
+  navbar:
+    left:
+    - href: index.qmd
+      text: Home
+    - text: Tutoring
+      menu:
+        - text: "Course Offerings"
+          href: offerings.qmd
+        - text: "Pricings and Policies"
+          href: policies.qmd
+        - text: "About Me"
+          href: about.qmd
+        - text: "Contact Me"
+          href: contact.qmd
+    - text: References
+      menu:
+        - text: "All References"
+          href: References/index.qmd
+        - text: "General" 
+          href: References/General_index.qmd
+        - text: "Chemistry" 
+          href: References/Chemistry_index.qmd
+  sidebar:
+    - id: references 
+      title: "References"
+      style: "docked"
+      collapse-level: 1 # keeps section collapsed until clicked.
+      contents:
+        - text: "All References"
+          href: References/index.qmd
+        - section: "General Tips"
+          href: References/General_index.qmd
+          contents:
+            - href: References/General/test_preparation.qmd
+              text: "Studying for Exams"
+            - href: References/General/Studying_AI_Age.qmd
+              text: "Studying in the AI Age"
+        - section: "Chemistry"
+          href: References/Chemistry_index.qmd
+          contents:
+            - href: References/Chemistry/Chemistry_Balancing.qmd
+              text: "Balancing Chemical Equations"
+
+
+
+format:
+  html:
+    theme:
+      - minty
+      - brand
+    fontsize: 1.1em
+    css: styles.css
+    toc: true
+
+

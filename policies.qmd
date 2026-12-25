@@ -1,0 +1,75 @@
+---
+title: "Pricing and Policies"
+---
+
+<style>
+    .spaced-bullets ul > li {
+        margin-bottom: 0.5rem;
+    }
+    .spaced-bullets ul > li > p {
+        margin-bottom: 0
+    }
+    .spaced-bullets ul > li:last-child {
+        margin-bottom: 0
+    }
+</style>
+
+<style>
+    .pricing-table th + th,
+    .pricing-table td + td {
+        border-left: 1px solid #dee2e6;
+    }
+    .pricing-table th:nth-child(n+2),
+    .pricing-table td:nth-child(n+2) {
+        text-align: center;
+    }
+</style>
+
+<b>Base Pricing:</b>
+
+:::{.pricing-table}
+| Course Level | In-Person | Online |
+| :--- | :---: | :---: |
+| High School |	$50/hr | $40/hr |
+| High School (AP/IB) | $60/hr | $48/hr |
+| College |	$70/hr | $56/hr |
+:::
+
+:::{.spaced-bullets}
+*	I care deeply about making my services affordable to a wide variety of students, so I try to work with students to find ways to find a price that works for them.
+*	I offer price adjustments for meeting in a location more convenient for me, for referrals to online services such as Wyzant, for scheduling lessons in multiples, or for scheduling lessons with a friend or classmate. If none of the above prices are within your budget, please feel free to reach out and we can try to work something out. 
+*	Please note that rates are subject to change for new inquiries. However, once we agree on a rate, I guarantee that rate for the entire academic year. 
+:::
+
+<p style="margin-bottom: 0.75rem;"><b>Policies:</b></p>
+
+<p style="margin-bottom: 0.25rem;"><u>Scheduling:</u></p>
+
+:::{.spaced-bullets}
+*	I am generally available for lessons between 9 AM and 7 PM Central Time all days of the week.
+*	I am open to any schedule that suits the student, though my personal experience is that a weekly 2-hour block tends to yield the best lessons.
+*	Having been a student myself, I understand that balancing coursework, internships, jobs, and extracurriculars often leads to a very hectic schedule. Part of treating students as capable decision-makers means that I never want to punish a student for life happening. As a result, I do not charge fees for cancellations and rescheduling.
+*	I do spend time preparing for lessons, so I ask students to do their best to let me know 6 hours beforehand if they will need to cancel or reschedule.
+*	I will do my best to find a make-up time slot, but priority is given to students in their scheduled time slots. 
+*	Unfortunately, I do have to protect my own time, so repeat cancellations with no notice or explanation may result in my releasing the time slot to other students. 
+:::
+
+<p style="margin-bottom: 0.25 rem;"><u>Location:</u></p>
+
+:::{.spaced-bullets}
+*	I primarily serve the city of Chicago and nearby suburbs for in-person tutoring, but I am happy to accept students around the United States for online tutoring.
+*	For students in the farther suburbs of Chicago, please feel free to reach out to me. I am willing to drive out depending on schedule and distance, but I might ask to avoid times when traffic is bad or to meet at a public library closer to the city.
+*	I am happy to meet at a place chosen by the student as long as it is conducive to study sessions.
+:::
+
+<p style="margin-bottom: 0.25rem;"><u>Payments:</u></p>
+
+:::{.spaced-bullets}
+*	I accept cash, checks, Venmo, Zelle, and PayPal payments. 
+*	My first session with any student is treated as a free 60-minute consultation meant to determine a good fit.
+*	I try to be reasonable and understanding about overtime, as long as neither the student nor I have other commitments to attend to. I would never stop in the middle of a problem just because the clock hits our scheduled end time. 
+*	I will never charge the student for more than the scheduled time without explicit agreement from the student. 
+*	I understand that sometimes payments are late, but I do request that, outside of extenuating circumstances, payments be made before the next lesson for simpler accounting. 
+*	For tutoring through third-party platforms such as Wyzant, the platform handles payment.
+
+:::

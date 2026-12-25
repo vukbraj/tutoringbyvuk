@@ -1,0 +1,17 @@
+---
+title: "About Me"
+---
+Hello! My name is Vuk, and I’m a tutor specializing in helping you with advanced math and science coursework. I specialize in high school- and college-level physics, chemistry, and applied math courses. I have a B.A. in physics and in chemistry from the University of Chicago and a Ph.D. in materials science from Northwestern University.  After finishing my Ph.D. I worked as a postdoctoral researcher at Argonne National Laboratory in Lemont, IL for three years and, after that, I spent two years at a t startup in the bay area working on the development of biomagnetic sensors. Now, I use that experience to help students learn math and science in a practical way.
+
+I specialize in helping high-school and college students in a wide range of classes in physics, chemistry, and applied math. During my own years a student, I was fortunate enough to be in a position where I had a lot of amazing teachers and mentors who supported me while still pushing me to grow and learn. But I also saw that the world of research science is full of poor mentors who inhibit students and turn them away from science and math. And so, I made it my goal to always encourage students and mentees while challenging them to grow into the best versions of themselves. 
+
+That said, one of the best ways to help students become the best version of themselves is to respect the diversity of students that take STEM classes. Some STEM students are there because they have a deep love of the subject matter from childhood, some are there because the class is a steppingstone to a future career path. Both reasons are valid and most students lie somewhere in between. I truly believe that all people, regardless of where they lie on this spectrum deserve a quality education that respects their goals. This is why treating each student as an adult capable of making their own decisions about their education, regardless of age, is one of my core student philosophies. I strive to work together with students to master the material on their terms, while providing honest and constructive feedback on areas of improvement. 
+
+If you’re looking to solidify your physics, chemistry, or applied math coursework, whether it be to achieve a better grade for graduate and professional school applications, to understand a field you are passionate about better, or simply to stay afloat in the next term, I’d love to work with you! 
+
+<img 
+    src="Assets/AboutMe_ProfilePic.svg"
+    alt="Portrait of Vuk" 
+    width="220"
+    style="display: block; margin: 2rem auto 1rem auto;"
+    >
