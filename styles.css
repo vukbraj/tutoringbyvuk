@@ -200,3 +200,16 @@ z-index: -1;
 #title-block-header .description{
     display: none;
 }
+
+
+  @media (min-width: 992px) {
+  #quarto-margin-sidebar {
+    min-width: 240px;
+  }
+
+  #quarto-content.page-columns,
+  .navbar > .container-fluid {
+    max-width: 1320px;
+    margin-inline: auto;
+  }
+}
