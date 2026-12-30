@@ -3,8 +3,12 @@ title: "Chemistry References"
 listing:
     contents:
         - "Chemistry/*.qmd"
-    type: grid #or "table" for a compact, sortable list
+    type: grid # or "table" for a compact, sortable list
     categories: true
     sort: "title asc" 
     fields: [title, description, categories, reading-time]
 ---
+
+:::{style="margin-top: 1.5rem; text-align:center;"}
+[All References](/References/index.qmd){.btn-tutorsite}
+:::
